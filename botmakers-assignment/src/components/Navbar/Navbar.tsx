@@ -3,11 +3,11 @@ import logo from "../../assets/images/logo.png";
 function Navbar() {
   return (
     <nav className="w-full bg-[#111111] border-b border-gray-800">
-      <div className="max-w-7xl mx-auto flex items-center justify-between px-8 py-3">
+      <div className="max-w-7xl mx-auto flex items-center justify-between px-8 py-4">
         {/* Logo */}
-        <img src={logo} alt="BotLeague Logo" className="h-9 object-contain" />
+        <img src={logo} alt="BotLeague Logo" className="h-10 object-contain" />
         {/* Navigation */}
-        <ul className="flex items-center gap-12">
+        <ul className="flex items-center gap-14">
   {navItems.map((item) => (
     <li
       key={item}
