@@ -1,40 +1,37 @@
 import logo from "../../assets/images/logo.png";
-
+ const navItems = [ "Events", "Programs", "Community", "Ranks"];
 function Navbar() {
   return (
-    <nav className="w-full bg-[#0d0d0d] border-b border-gray-800">
-      <div className="max-w-7xl mx-auto flex items-center justify-between px-8 py-4">
-
+    <nav className="w-full bg-[#111111] border-b border-gray-800">
+      <div className="max-w-7xl mx-auto flex items-center justify-between px-8 py-3">
         {/* Logo */}
-        <div className="flex items-center">
-          <img
-            src={logo}
-            alt="BotLeague Logo"
-            className="h-12"
-          />
-        </div>
-
+        <img src={logo} alt="BotLeague Logo" className="h-9 object-contain" />
         {/* Navigation */}
-        <ul className="hidden lg:flex items-center gap-8 text-white text-sm font-medium">
-          <li className="hover:text-red-500 cursor-pointer transition">Community</li>
-          <li className="hover:text-red-500 cursor-pointer transition">Events</li>
-          <li className="hover:text-red-500 cursor-pointer transition">Prizes</li>
-          <li className="hover:text-red-500 cursor-pointer transition">Leaderboard</li>
-          <li className="hover:text-red-500 cursor-pointer transition">Blog</li>
-          <li className="hover:text-red-500 cursor-pointer transition">Contact</li>
-        </ul>
+        <ul className="flex items-center gap-12">
+  {navItems.map((item) => (
+    <li
+      key={item}
+      className="relative cursor-pointer group"
+    >
+      <span className="text-white text-[15px] font-medium uppercase tracking-wide transition-colors duration-300 group-hover:text-[#ff4d4d]">
+  {item}
+</span>
 
+      <span className="absolute left-1/2 -translate-x-1/2 -bottom-4 h-[2px] w-0 bg-[#ff4d4d] transition-all duration-300 group-hover:w-12"></span>
+    </li>
+  ))}
+
+</ul>
         {/* Buttons */}
-        <div className="flex gap-3">
-          <button className="border border-red-500 px-5 py-2 rounded-md text-white hover:bg-red-500 transition">
+        <div className="flex items-center gap-3">
+          <button className="border border-red-500 text-white px-4 py-2 rounded-md hover:bg-red-500 transition-all duration-300">
             Login
           </button>
 
-          <button className="bg-red-600 hover:bg-red-700 transition px-5 py-2 rounded-md text-white">
+          <button className="bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition-all duration-300">
             Register
           </button>
         </div>
-
       </div>
     </nav>
   );
