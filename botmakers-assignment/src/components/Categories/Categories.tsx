@@ -1,5 +1,13 @@
+import WhatIsBotLeague from "./WhatIsBotLeague";
+import CategoryCards from "./CategoryCards";
+
 function Categories() {
-  return <h1>Categories</h1>;
+  return (
+    <>
+      <WhatIsBotLeague />
+      <CategoryCards />
+    </>
+  );
 }
 
 export default Categories;
